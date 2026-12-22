@@ -6,7 +6,6 @@
   <p>
     <a href="https://krutika-0510.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-visit-18243a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/krutika-pardule-994b12282"><img src="https://img.shields.io/badge/LINKEDIN-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:krutika.pardule@gmail.com"><img src="https://img.shields.io/badge/EMAIL-contact-6D5DFB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
