@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="t d">
+<title id="t">Krutika Pardule's technology stack</title>
+<desc id="d">Technology groups: languages, frontend, backend, database and developer tools.</desc>
+<rect width="1000" height="230" rx="16" fill="#111820" stroke="#31424a"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="28" y="34" fill="#8fcfc5" font-size="13" letter-spacing="2.5">LANGUAGES</text>
+  <text x="28" y="68" fill="#e8eef0" font-size="17" font-weight="600">JavaScript</text>
+  <text x="190" y="68" fill="#e8eef0" font-size="17" font-weight="600">Python</text>
+  <text x="310" y="68" fill="#e8eef0" font-size="17" font-weight="600">HTML</text>
+  <text x="410" y="68" fill="#e8eef0" font-size="17" font-weight="600">CSS</text>
+  <path d="M28 88H972" stroke="#31424a"/>
+  <text x="28" y="119" fill="#8fcfc5" font-size="13" letter-spacing="2.5">FRONTEND</text>
+  <text x="28" y="151" fill="#e8eef0" font-size="17" font-weight="600">React</text>
+  <text x="130" y="151" fill="#e8eef0" font-size="17" font-weight="600">React Native</text>
+  <text x="300" y="151" fill="#e8eef0" font-size="17" font-weight="600">Expo</text>
+  <text x="400" y="151" fill="#e8eef0" font-size="17" font-weight="600">Vite</text>
+  <path d="M28 170H972" stroke="#31424a"/>
+  <text x="28" y="202" fill="#8fcfc5" font-size="13" letter-spacing="2.5">BACKEND &amp; TOOLS</text>
+  <text x="250" y="202" fill="#e8eef0" font-size="16" font-weight="600">Node.js</text>
+  <text x="355" y="202" fill="#e8eef0" font-size="16" font-weight="600">Express</text>
+  <text x="465" y="202" fill="#e8eef0" font-size="16" font-weight="600">MongoDB</text>
+  <text x="590" y="202" fill="#e8eef0" font-size="16" font-weight="600">Git</text>
+  <text x="660" y="202" fill="#e8eef0" font-size="16" font-weight="600">GitHub</text>
+  <g fill="#8fcfc5">
+    <circle cx="16" cy="62" r="4"/><circle cx="16" cy="145" r="4"/><circle cx="16" cy="196" r="4"/>
+  </g>
+</g>
+</svg>
