@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/><stop offset=".55" stop-color="#111A2D"/><stop offset="1" stop-color="#21183D"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#7CE7D5"/><stop offset=".5" stop-color="#9A8BFA"/><stop offset="1" stop-color="#7CE7D5"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#8BDBD0" stop-opacity=".28"/><stop offset="1" stop-color="#8BDBD0" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#9CA3AF" stroke-opacity=".08" stroke-width="1"/></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+    <clipPath id="clip"><rect width="1200" height="300" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle cx="1000" cy="145" r="180" fill="url(#glow)" filter="url(#blur)"/>
+    <path d="M0 252C220 210 350 320 560 258S930 180 1200 230" stroke="#8BDBD0" stroke-opacity=".12" stroke-width="1.5"/>
+    <path d="M0 270C240 228 370 338 590 276S950 198 1200 248" stroke="#A78BFA" stroke-opacity=".12" stroke-width="1.5"/>
+    <g font-family="Arial,Helvetica,sans-serif">
+      <text x="66" y="77" fill="#8BDBD0" font-size="13" letter-spacing="4">PERSONAL BUILD SYSTEM / 001</text>
+      <text x="64" y="137" fill="#F4F7FB" font-size="43" font-weight="700" letter-spacing="1">IDEAS INTO</text>
+      <text x="64" y="187" fill="#F4F7FB" font-size="43" font-weight="700" letter-spacing="1">WORKING SYSTEMS.</text>
+      <text x="67" y="226" fill="#AAB6C8" font-size="16" letter-spacing="1.5">LEARN  /  BUILD  /  TEST  /  IMPROVE</text>
+      <rect x="66" y="249" width="260" height="2" rx="1" fill="#344258"/>
+      <rect x="66" y="249" width="76" height="2" rx="1" fill="url(#flow)">
+        <animate attributeName="x" values="66;250;66" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="76;34;76" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(855 150)">
+      <circle r="105" stroke="#8BDBD0" stroke-opacity=".17" stroke-width="1.2" stroke-dasharray="3 9">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="78" stroke="#A78BFA" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="42 12 4 12">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="49" stroke="#8BDBD0" stroke-opacity=".35" stroke-width="1.2"/>
+      <circle r="13" fill="#8BDBD0" fill-opacity=".12" stroke="#8BDBD0" stroke-width="1.5"/>
+      <circle r="5" fill="#8BDBD0"><animate attributeName="r" values="4;7;4" dur="2.2s" repeatCount="indefinite"/></circle>
+      <g fill="#A78BFA">
+        <circle cx="0" cy="-78" r="5"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+        <circle cx="78" cy="0" r="4"><animate attributeName="opacity" values="1;.3;1" dur="2.7s" repeatCount="indefinite"/></circle>
+        <circle cx="0" cy="78" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="1.8s" repeatCount="indefinite"/></circle>
+      </g>
+      <path d="M-155 -54H-105L-78 -27M49 -78H110L135 -53M78 49L116 87H162M-49 78H-115L-142 105" stroke="url(#flow)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7">
+        <animate attributeName="stroke-dashoffset" values="0;-48" dur="3s" repeatCount="indefinite"/>
+      </path>
+      <g fill="#D9E4F2" font-family="monospace" font-size="10" letter-spacing="1">
+        <text x="-183" y="-66">INPUT</text><text x="119" y="-67">BUILD</text><text x="127" y="105">SHIP</text>
+      </g>
+    </g>
+    <g opacity=".22">
+      <path d="M710 0V300M735 0V300M1110 0V300" stroke="#8BDBD0" stroke-width="1"/>
+      <path d="M690 42H1200M690 258H1200" stroke="#A78BFA" stroke-width="1"/>
+    </g>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#flow)" opacity=".85"/>
+    <rect x="-120" y="0" width="70" height="300" fill="#FFFFFF" opacity=".035" transform="skewX(-18)">
+      <animate attributeName="x" values="-180;1320" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1" y="1" width="1198" height="298" rx="21" stroke="#8BDBD0" stroke-opacity=".22"/>
+  </g>
+</svg>
