@@ -26,33 +26,24 @@ Computer Engineering student focused on learning software development through pr
 <table>
   <tr>
     <td width="50%" valign="top">
-      **[GroceryWise ↗](https://github.com/krutika-0510/GroceryWise)**
-
-      <sub>FULL-STACK · MOBILE</sub>
-
-      A household-focused application bringing pantry, grocery, and food-planning workflows together.
-
-      <sub>React Native · Expo · JavaScript · Node.js · Express · MongoDB</sub>
+      <h3><a href="https://github.com/krutika-0510/GroceryWise">GroceryWise ↗</a></h3>
+      <p><sub>FULL-STACK · MOBILE</sub></p>
+      <p>A household-focused application bringing pantry, grocery, and food-planning workflows together.</p>
+      <p><sub>React Native · Expo · JavaScript · Node.js · Express · MongoDB</sub></p>
     </td>
     <td width="50%" valign="top">
-      **[Jewellery UI Challenge ↗](https://github.com/krutika-0510/jewellery-ui-challenge)**
-
-      <sub>FRONTEND · UI ENGINEERING</sub>
-
-      A storefront concept focused on product presentation, responsive layouts, and shopping experience.
-
-      <sub>React · JavaScript · CSS</sub>
+      <h3><a href="https://github.com/krutika-0510/jewellery-ui-challenge">Jewellery UI Challenge ↗</a></h3>
+      <p><sub>FRONTEND · UI ENGINEERING</sub></p>
+      <p>A storefront concept focused on product presentation, responsive layouts, and shopping experience.</p>
+      <p><sub>React · JavaScript · CSS</sub></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      **[Developer Portfolio ↗](https://krutika-0510.github.io)**
-
-      <sub>PERSONAL WEB EXPERIENCE</sub>
-
-      A portfolio bringing together my projects, development work, and learning journey.
-
-      <sub>React · Vite · GSAP · Motion</sub>
+      <h3><a href="https://krutika-0510.github.io">Developer Portfolio ↗</a></h3>
+      <p><sub>PERSONAL WEB EXPERIENCE</sub></p>
+      <p>A portfolio bringing together my projects, development work, and learning journey.</p>
+      <p><sub>React · Vite · GSAP · Motion</sub></p>
     </td>
   </tr>
 </table>
