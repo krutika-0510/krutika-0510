@@ -1,31 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Krutika Pardule — Computer Engineering Student</title>
-  <desc id="desc">A clean charcoal banner with teal accents and understated geometric details.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Krutika Pardule — Software Developer in the making</title>
+  <desc id="desc">A modern charcoal developer banner with a teal accent and a stylized code editor panel.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101820"/>
-      <stop offset="1" stop-color="#1c2932"/>
+      <stop offset="0" stop-color="#0d151c"/>
+      <stop offset="1" stop-color="#1b2b34"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#72c8bb"/>
-      <stop offset="1" stop-color="#a4d9d1"/>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#69c5b7"/>
+      <stop offset="1" stop-color="#b0e2d9"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#d7e2e8" stroke-opacity=".045" stroke-width="1"/>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#d8e4e9" stroke-opacity=".04"/>
     </pattern>
   </defs>
-  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
-  <rect width="6" height="320" rx="3" fill="url(#accent)"/>
-  <circle cx="1030" cy="160" r="174" fill="none" stroke="#8fcfc5" stroke-opacity=".10" stroke-width="1.5"/>
-  <circle cx="1030" cy="160" r="130" fill="none" stroke="#8fcfc5" stroke-opacity=".13" stroke-width="1.5"/>
-  <circle cx="1030" cy="160" r="86" fill="none" stroke="#8fcfc5" stroke-opacity=".16" stroke-width="1.5"/>
-  <path d="M930 60L1130 260M1130 60L930 260" stroke="#8fcfc5" stroke-opacity=".10" stroke-width="1"/>
-  <circle cx="1030" cy="160" r="5" fill="#8fcfc5"/>
-  <text x="76" y="78" fill="#8fcfc5" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4">COMPUTER ENGINEERING STUDENT</text>
-  <text x="72" y="158" fill="#f3f6f7" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing=".3">KRUTIKA PARDULE</text>
-  <text x="76" y="207" fill="#c3cfd5" font-family="Arial, Helvetica, sans-serif" font-size="23">Building thoughtful software, one project at a time.</text>
-  <rect x="76" y="244" width="54" height="3" rx="1.5" fill="url(#accent)"/>
-  <text x="76" y="278" fill="#91a1aa" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3">DEVELOPMENT  /  SYSTEMS  /  PRACTICAL AI</text>
-  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#ffffff" stroke-opacity=".10"/>
+  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+  <rect x="0" y="0" width="7" height="360" rx="3" fill="url(#teal)"/>
+  <circle cx="1080" cy="42" r="190" fill="#70c9bb" opacity=".045"/>
+  <text x="76" y="76" fill="#8fcfc5" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="4">COMPUTER ENGINEERING · INDIA</text>
+  <text x="72" y="157" fill="#f4f7f8" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700">KRUTIKA PARDULE</text>
+  <text x="76" y="207" fill="#c4d0d5" font-family="Arial,Helvetica,sans-serif" font-size="23">Turning ideas into practical software.</text>
+  <rect x="76" y="242" width="58" height="4" rx="2" fill="url(#teal)"/>
+  <text x="76" y="283" fill="#9aabb3" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3">FULL-STACK  /  BACKEND  /  PRACTICAL AI</text>
+  <g transform="translate(790 88)">
+    <rect width="330" height="190" rx="12" fill="#0b1218" stroke="#78918f" stroke-opacity=".38"/>
+    <path d="M0 38H330" stroke="#78918f" stroke-opacity=".28"/>
+    <circle cx="20" cy="19" r="4" fill="#e58c86"/>
+    <circle cx="36" cy="19" r="4" fill="#d9bd78"/>
+    <circle cx="52" cy="19" r="4" fill="#83c9ad"/>
+    <text x="22" y="72" fill="#8fcfc5" font-family="monospace" font-size="13">const</text>
+    <text x="66" y="72" fill="#e6edf0" font-family="monospace" font-size="13">build = (idea) =&gt; {</text>
+    <text x="42" y="101" fill="#b9c8ce" font-family="monospace" font-size="13">learn(idea);</text>
+    <text x="42" y="130" fill="#b9c8ce" font-family="monospace" font-size="13">solve(realProblems);</text>
+    <text x="42" y="159" fill="#8fcfc5" font-family="monospace" font-size="13">return</text>
+    <text x="99" y="159" fill="#e6edf0" font-family="monospace" font-size="13">somethingUseful;</text>
+    <text x="22" y="181" fill="#8fcfc5" font-family="monospace" font-size="13">};</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#ffffff" stroke-opacity=".10"/>
 </svg>
