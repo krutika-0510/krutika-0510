@@ -55,14 +55,11 @@ I'm a Computer Engineering student learning software development by building pra
 
 ---
 
-## 03 / Technical toolkit
+## 03 / Tech stack
 
-| Area | Technologies |
-|---|---|
-| **Languages** | JavaScript · Python · HTML · CSS |
-| **Frontend** | React · React Native · Expo · Vite |
-| **Backend** | Node.js · Express · REST APIs |
-| **Database & tools** | MongoDB · Git · GitHub |
+<div align="center">
+  <img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/main/assets/tech-stack.svg" width="100%" alt="Technology stack: JavaScript, Python, HTML, CSS, React, React Native, Expo, Vite, Node.js, Express, MongoDB, Git and GitHub" />
+</div>
 
 ## 04 / Current focus
 
@@ -83,7 +80,15 @@ I'm a Computer Engineering student learning software development by building pra
   </tr>
 </table>
 
-## 05 / Learning & experience
+## 05 / GitHub contribution activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph showing activity across GitHub contributions" />
+</div>
+
+<sub>The animation is generated automatically from my GitHub contribution calendar. GitHub's own contribution calendar is also visible further down my profile.</sub>
+
+## 06 / Learning & experience
 
 **Deloitte Australia — Technology Job Simulation** · Forage
 
