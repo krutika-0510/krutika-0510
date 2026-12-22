@@ -1,34 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Krutika Pardule — Developer Profile</title>
-  <desc id="desc">A modern dark gradient banner with the words Turning ideas into working software.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Krutika Pardule — Software Developer</title>
+  <desc id="desc">Minimal charcoal developer banner with restrained teal accents and a simple code motif.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101827"/>
-      <stop offset="0.55" stop-color="#18243a"/>
-      <stop offset="1" stop-color="#29204a"/>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111820"/>
+      <stop offset="1" stop-color="#1a2530"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#64d8cb"/>
-      <stop offset="1" stop-color="#a78bfa"/>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#76cfc2"/>
+      <stop offset="1" stop-color="#9aabc0"/>
     </linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#dce7ed" opacity=".12"/>
     </pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
   </defs>
-  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
-  <circle cx="1000" cy="90" r="105" fill="#8b5cf6" opacity=".18" filter="url(#glow)"/>
-  <circle cx="1090" cy="250" r="100" fill="#2dd4bf" opacity=".12" filter="url(#glow)"/>
-  <path d="M880 0L1200 0L1200 320" fill="none" stroke="url(#accent)" stroke-opacity=".45" stroke-width="2"/>
-  <path d="M920 320L1200 40M1000 320L1200 120M1080 320L1200 200" stroke="#c4b5fd" stroke-opacity=".18" stroke-width="1.5"/>
-  <rect x="72" y="66" width="8" height="188" rx="4" fill="url(#accent)"/>
-  <text x="112" y="112" fill="#9ee9df" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="5">COMPUTER ENGINEERING · INDIA</text>
-  <text x="108" y="178" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="1">KRUTIKA PARDULE</text>
-  <text x="112" y="222" fill="#d7deeb" font-family="Arial, Helvetica, sans-serif" font-size="25">Turning ideas into working software.</text>
-  <text x="112" y="270" fill="#aab8ce" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">LEARN  /  BUILD  /  IMPROVE</text>
-  <g transform="translate(1030 145)" fill="none" stroke="url(#accent)" stroke-width="3">
-    <rect x="-45" y="-45" width="90" height="90" rx="20" opacity=".85"/>
-    <path d="M-17 -13L-31 0L-17 13M17 -13L31 0L17 13M7 -22L-7 22" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect width="1200" height="300" rx="18" fill="url(#base)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#dots)"/>
+  <rect x="0" y="0" width="7" height="300" rx="3" fill="#76cfc2"/>
+  <text x="72" y="76" fill="#8fcfc5" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4">COMPUTER ENGINEERING STUDENT</text>
+  <text x="68" y="151" fill="#f2f5f7" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing=".5">KRUTIKA PARDULE</text>
+  <text x="72" y="199" fill="#c0cbd2" font-family="Arial, Helvetica, sans-serif" font-size="24">Building thoughtful software, one project at a time.</text>
+  <path d="M72 238H650" stroke="url(#line)" stroke-width="2" opacity=".8"/>
+  <text x="72" y="270" fill="#82929d" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3">DEVELOPMENT  /  SYSTEMS  /  PRACTICAL AI</text>
+  <g transform="translate(925 146)" font-family="monospace">
+    <rect x="-100" y="-76" width="220" height="152" rx="12" fill="#10171e" stroke="#34434c"/>
+    <circle cx="-78" cy="-54" r="4" fill="#82929d"/>
+    <circle cx="-62" cy="-54" r="4" fill="#82929d" opacity=".65"/>
+    <circle cx="-46" cy="-54" r="4" fill="#82929d" opacity=".4"/>
+    <path d="M-67 -5L-82 8L-67 21M-28 -5L-13 8L-28 21" stroke="#8fcfc5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M8 -11L-2 28" stroke="#d0dae0" stroke-width="3" stroke-linecap="round"/>
+    <rect x="28" y="2" width="48" height="12" rx="3" fill="#8fcfc5" opacity=".7"/>
+    <rect x="-66" y="48" width="142" height="4" rx="2" fill="#34434c"/>
+    <rect x="-66" y="48" width="76" height="4" rx="2" fill="#8fcfc5">
+      <animate attributeName="width" values="38;110;38" dur="5s" repeatCount="indefinite"/>
+    </rect>
   </g>
+  <rect x="1" y="1" width="1198" height="298" rx="17" stroke="#ffffff" stroke-opacity=".09"/>
 </svg>
