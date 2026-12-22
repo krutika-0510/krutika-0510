@@ -80,13 +80,13 @@ I'm a Computer Engineering student learning software development by building pra
   </tr>
 </table>
 
-## 05 / GitHub contribution activity
+## 05 / Development workflow
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph showing activity across GitHub contributions" />
+  <img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/main/assets/development-workflow.svg" width="100%" alt="Development workflow: understand, plan, build, test, and improve" />
 </div>
 
-<sub>The animation is generated automatically from my GitHub contribution calendar. GitHub's own contribution calendar is also visible further down my profile.</sub>
+<sub>A simple, repeatable approach I use to turn a problem into a working solution and keep improving it.</sub>
 
 ## 06 / Learning & experience
 
