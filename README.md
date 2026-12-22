@@ -66,6 +66,16 @@ understanding how systems work behind the interface, and exploring practical AI 
   <img src="https://streak-stats.demolab.com?user=krutika-0510&hide_border=true&background=0D1117&ring=8BDBD0&fire=A78BFA&currStreakLabel=8BDBD0&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" width="75%" />
 </div>
 
+### Contribution flow
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph" width="100%" />
+</div>
+
+<sub>The contribution animation is generated automatically by GitHub Actions once the workflow completes.</sub>
+
+---
+
 ## 05 / LEARNING IN PRACTICE
 
 **Deloitte Australia — Technology Job Simulation**  
