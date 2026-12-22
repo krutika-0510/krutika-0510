@@ -3,6 +3,8 @@
 <div align="center">
   <img src="assets/profile-banner.svg" alt="Krutika Pardule — Turning ideas into working software" width="100%" />
 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=8BDBD0&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;Building+projects%2C+one+iteration+at+a+time;Exploring+Full-Stack+%26+AI+Applications;Learn.+Build.+Improve." alt="Animated introduction" />
+
   <p>
     <a href="https://krutika-0510.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-18243a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/krutika-pardule-994b12282"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -104,7 +106,7 @@ Worked through Python tasks involving telemetry JSON conversion, ISO timestamp h
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:18243a,100:29204a&height=3&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18243a,100:29204a&height=110&section=footer&animation=fadeIn" width="100%" alt="" />
   <h3>LEARN WITH INTENT. BUILD WITH PURPOSE. IMPROVE WITH EVERY ITERATION.</h3>
   <p><a href="https://krutika-0510.github.io">Portfolio</a> · <a href="https://www.linkedin.com/in/krutika-pardule-994b12282">LinkedIn</a> · <a href="https://github.com/krutika-0510">GitHub</a></p>
   <sub>Open to learning, collaboration, and early-career opportunities.</sub>
