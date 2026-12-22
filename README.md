@@ -5,7 +5,6 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=8BDBD0&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;Building+projects%2C+one+iteration+at+a+time;Exploring+Full-Stack+%26+AI+Applications;Learn.+Build.+Improve." alt="Animated introduction" />
 
-  <img src="assets/engineering-motion.svg" alt="Animated engineering visual: ideas into working systems" width="100%" />
 
   <p>
     <a href="https://krutika-0510.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-18243a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
