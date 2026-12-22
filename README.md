@@ -50,7 +50,7 @@ I'm a Computer Engineering student learning software development by building pra
 </table>
 
 <div align="center">
-  <h3><a href="https://krutika-0510.github.io">03. Developer Portfolio ↗</a></h3>
+  <h3><a href="https://krutika-0510.github.io">Developer Portfolio ↗</a></h3>
   <p>A personal web experience showcasing my projects, development work, and learning journey.</p>
   <p><sub>React · Vite · GSAP · Motion</sub></p>
 </div>
@@ -59,15 +59,23 @@ I'm a Computer Engineering student learning software development by building pra
 
 ## 03 / Tech stack
 
-<div align="center">
-  <p><strong>LANGUAGES</strong></p>
-  <img src="https://skillicons.dev/icons?i=js,python,html,css&theme=dark" alt="JavaScript, Python, HTML and CSS" />
-  <p><strong>FRONTEND & MOBILE</strong></p>
-  <img src="https://skillicons.dev/icons?i=react,vite&theme=dark" alt="React and Vite" />
-  <p><strong>BACKEND & TOOLS</strong></p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vscode&theme=dark" alt="Node.js, Express, MongoDB, Git, GitHub and VS Code" />
-  <p><sub>Technologies used in my projects and current learning.</sub></p>
-</div>
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <strong>LANGUAGES</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=js,python,html,css&theme=dark&perline=4" alt="JavaScript, Python, HTML and CSS" />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <strong>FRONTEND</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,vite&theme=dark&perline=4" alt="React and Vite" />
+    </td>
+    <td width="34%" align="center" valign="top">
+      <strong>BACKEND & TOOLS</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vscode&theme=dark&perline=3" alt="Node.js, Express, MongoDB, Git, GitHub and VS Code" />
+    </td>
+  </tr>
+</table>
+<p align="center"><sub>Technologies used in my projects and current learning.</sub></p>
 
 ## 04 / Current focus
 
