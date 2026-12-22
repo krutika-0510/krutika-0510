@@ -60,7 +60,13 @@ I'm a Computer Engineering student learning software development by building pra
 ## 03 / Tech stack
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/main/assets/tech-stack.svg" width="100%" alt="Technology stack: JavaScript, Python, HTML, CSS, React, React Native, Expo, Vite, Node.js, Express, MongoDB, Git and GitHub" />
+  <p><strong>LANGUAGES</strong></p>
+  <img src="https://skillicons.dev/icons?i=js,python,html,css&theme=dark" alt="JavaScript, Python, HTML and CSS" />
+  <p><strong>FRONTEND & MOBILE</strong></p>
+  <img src="https://skillicons.dev/icons?i=react,vite&theme=dark" alt="React and Vite" />
+  <p><strong>BACKEND & TOOLS</strong></p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vscode&theme=dark" alt="Node.js, Express, MongoDB, Git, GitHub and VS Code" />
+  <p><sub>Technologies used in my projects and current learning.</sub></p>
 </div>
 
 ## 04 / Current focus
@@ -85,10 +91,12 @@ I'm a Computer Engineering student learning software development by building pra
 ## 05 / GitHub contribution graph
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D GitHub contribution calendar" />
+  <a href="https://github.com/krutika-0510">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=krutika-0510&bg_color=111820&color=8fcfc5&line=55c6b3&point=e8eef0&area=true&hide_border=true&custom_title=Contributions%20over%20time%20%E2%80%94%20last%2031%20days" width="100%" alt="Date-based GitHub activity graph showing actual contributions over the last 31 days" />
+  </a>
 </div>
 
-<sub>A 3D view of my actual GitHub contribution calendar, refreshed automatically by GitHub Actions.</sub>
+<sub>A live, date-based view of my GitHub activity. It reflects recorded contributions rather than decorative sample data.</sub>
 
 ## 06 / Learning & experience
 
