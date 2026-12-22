@@ -34,7 +34,7 @@ I'm a Computer Engineering student learning software development by building pra
       <a href="https://github.com/krutika-0510/GroceryWise"><img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/main/assets/grocerywise-preview.svg" width="100%" alt="GroceryWise mobile app preview" /></a>
       <h3><a href="https://github.com/krutika-0510/GroceryWise">01. GroceryWise ↗</a></h3>
       <p><strong>FULL-STACK · MOBILE</strong></p>
-      <p>A household-focused application bringing pantry, grocery, and food-planning workflows together.</p>
+      <p>A household-focused mobile application connecting pantry tracking, grocery lists, and food-planning workflows.</p>
       <p><sub>React Native · Expo · JavaScript · Node.js · Express · MongoDB</sub></p>
       <p><a href="https://github.com/krutika-0510/GroceryWise">Explore repository →</a></p>
     </td>
@@ -42,7 +42,7 @@ I'm a Computer Engineering student learning software development by building pra
       <a href="https://github.com/krutika-0510/jewellery-ui-challenge"><img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/main/assets/jewellery-preview.svg" width="100%" alt="Jewellery storefront UI preview" /></a>
       <h3><a href="https://github.com/krutika-0510/jewellery-ui-challenge">02. Jewellery UI Challenge ↗</a></h3>
       <p><strong>FRONTEND · UI ENGINEERING</strong></p>
-      <p>A storefront concept focused on product presentation, responsive layouts, and shopping experience.</p>
+      <p>A jewellery storefront UI concept focused on product presentation, responsive layouts, and a considered shopping experience.</p>
       <p><sub>React · JavaScript · CSS</sub></p>
       <p><a href="https://github.com/krutika-0510/jewellery-ui-challenge">Explore repository →</a></p>
     </td>
@@ -96,11 +96,11 @@ I'm a Computer Engineering student learning software development by building pra
 
 <div align="center">
   <a href="https://github.com/krutika-0510">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=krutika-0510&bg_color=111820&color=8fcfc5&line=55c6b3&point=e8eef0&area=true&hide_border=true&custom_title=Contributions%20over%20time%20%E2%80%94%20last%2031%20days" width="100%" alt="Date-based GitHub activity graph showing actual contributions over the last 31 days" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=krutika-0510&days=31&bg_color=111820&color=8fcfc5&title_color=8fcfc5&line=55c6b3&point=e8eef0&area_color=1f5c55&area=true&hide_border=true&radius=8&height=260&custom_title=Contributions%20over%20the%20last%2031%20days" width="100%" alt="Date-based GitHub activity graph showing actual contributions over the last 31 days" />
   </a>
 </div>
 
-<sub>A live, date-based view of my GitHub activity. It reflects recorded contributions rather than decorative sample data.</sub>
+<sub>A live, date-based view of recorded GitHub contributions across the last 31 days.</sub>
 
 ## 06 / Learning & experience
 
