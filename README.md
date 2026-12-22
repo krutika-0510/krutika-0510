@@ -59,23 +59,19 @@ I'm a Computer Engineering student learning software development by building pra
 
 ## 03 / Tech stack
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <strong>LANGUAGES</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=js,python,html,css&theme=dark&perline=4" alt="JavaScript, Python, HTML and CSS" />
-    </td>
-    <td width="33%" align="center" valign="top">
-      <strong>FRONTEND</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,vite&theme=dark&perline=4" alt="React and Vite" />
-    </td>
-    <td width="34%" align="center" valign="top">
-      <strong>BACKEND & TOOLS</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vscode&theme=dark&perline=3" alt="Node.js, Express, MongoDB, Git, GitHub and VS Code" />
-    </td>
-  </tr>
-</table>
-<p align="center"><sub>Technologies used in my projects and current learning.</sub></p>
+<div align="center">
+  <p><strong>LANGUAGES</strong></p>
+  <img src="https://skillicons.dev/icons?i=js,python,html,css&theme=dark" height="48" alt="JavaScript, Python, HTML and CSS" />
+  <br/><br/>
+  <p><strong>FRONTEND & MOBILE</strong></p>
+  <img src="https://skillicons.dev/icons?i=react,vite,expo&theme=dark" height="48" alt="React, Vite and Expo" />
+  <br/><br/>
+  <p><strong>BACKEND & DATABASE</strong></p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" height="48" alt="Node.js, Express and MongoDB" />
+  <br/><br/>
+  <p><strong>DEVELOPMENT TOOLS</strong></p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="48" alt="Git, GitHub and Visual Studio Code" />
+</div>
 
 ## 04 / Current focus
 
@@ -100,7 +96,7 @@ I'm a Computer Engineering student learning software development by building pra
 
 <div align="center">
   <a href="https://github.com/krutika-0510">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=krutika-0510&bg_color=111820&color=8fcfc5&line=55c6b3&point=e8eef0&area=true&hide_border=true&custom_title=Contributions%20over%20time%20%E2%80%94%20last%2031%20days" width="100%" alt="Date-based GitHub activity graph showing actual contributions over the last 31 days" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=krutika-0510&bg_color=111820&color=8fcfc5&line=55c6b3&point=e8eef0&area=true&hide_border=true&custom_title=Contributions%20over%20time%20%E2%80%94%20last%2031%20days" width="100%" alt="Date-based GitHub activity graph showing actual contributions over the last 31 days" />
   </a>
 </div>
 
