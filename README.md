@@ -71,7 +71,7 @@ Computer Engineering student focused on learning software development through pr
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krutika-0510&bg_color=111820&color=c0cbd2&line=8fcfc5&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=krutika-0510&bg_color=111820&color=c0cbd2&line=8fcfc5&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
 </div>
 
 ### Learning & experience
