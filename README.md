@@ -31,34 +31,52 @@ I'm a **Computer Engineering student** learning software development by building
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/krutika-0510/GroceryWise"><strong>GroceryWise ↗</strong></a>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/FULL--STACK-MOBILE-24423f?style=flat-square" alt="Full-stack mobile" />
+      <a href="https://github.com/krutika-0510/GroceryWise">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=krutika-0510&repo=GroceryWise&theme=transparent&hide_border=true&title_color=8fcfc5&text_color=c0cbd2&icon_color=8fcfc5" width="100%" alt="GroceryWise repository card" />
+      </a>
       <p>A household-focused application bringing pantry, grocery, and food-planning workflows together.</p>
       <sub>React Native · Expo · JavaScript · Node.js · Express · MongoDB</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/krutika-0510/jewellery-ui-challenge"><strong>Jewellery UI Challenge ↗</strong></a>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/FRONTEND-UI_ENGINEERING-24423f?style=flat-square" alt="Frontend UI engineering" />
+      <a href="https://github.com/krutika-0510/jewellery-ui-challenge">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=krutika-0510&repo=jewellery-ui-challenge&theme=transparent&hide_border=true&title_color=8fcfc5&text_color=c0cbd2&icon_color=8fcfc5" width="100%" alt="Jewellery UI Challenge repository card" />
+      </a>
       <p>A storefront concept focused on product presentation, responsive layouts, and shopping experience.</p>
       <sub>React · JavaScript · CSS</sub>
     </td>
   </tr>
+</table>
+
+<div align="center">
+  <a href="https://krutika-0510.github.io"><strong>Explore my Developer Portfolio ↗</strong></a>
+  <br/>
+  <sub>React · Vite · GSAP · Motion</sub>
+</div>
+
+---
+
+## 03 / What I'm focused on
+
+<table>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://krutika-0510.github.io"><strong>Developer Portfolio ↗</strong></a>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/WEB-PORTFOLIO-24423f?style=flat-square" alt="Web portfolio" />
-      <p>A personal web experience showcasing my projects, development work, and learning journey.</p>
-      <sub>React · Vite · GSAP · Motion</sub>
+    <td width="33%" valign="top">
+      <strong>01 · Build</strong>
+      <p>Creating useful applications and improving the experience from screen to server.</p>
+    </td>
+    <td width="33%" valign="top">
+      <strong>02 · Understand</strong>
+      <p>Strengthening my foundations in APIs, databases, and application architecture.</p>
+    </td>
+    <td width="33%" valign="top">
+      <strong>03 · Explore</strong>
+      <p>Learning where practical AI can make everyday software more helpful.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 03 / Tech stack
+## 04 / Tech stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,python,html,css,react,vite,nodejs,express,mongodb,git,github&theme=dark&perline=6" alt="Technology icons" />
@@ -66,7 +84,7 @@ I'm a **Computer Engineering student** learning software development by building
 
 ---
 
-## 04 / GitHub snapshot
+## 05 / GitHub snapshot
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=krutika-0510&show_icons=true&hide_border=true&bg_color=111820&title_color=8fcfc5&icon_color=8fcfc5&text_color=c0cbd2&rank_icon=github" alt="GitHub statistics" />
@@ -75,7 +93,7 @@ I'm a **Computer Engineering student** learning software development by building
 
 ---
 
-## 05 / Learning & experience
+## 06 / Learning & experience
 
 **Deloitte Australia — Technology Job Simulation** · Forage  
 Python tasks involving telemetry JSON conversion, ISO timestamp handling, and test validation.
