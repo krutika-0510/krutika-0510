@@ -31,6 +31,7 @@ I'm a Computer Engineering student learning software development by building pra
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/krutika-0510/GroceryWise"><img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/main/assets/grocerywise-preview.svg" width="100%" alt="GroceryWise mobile app preview" /></a>
       <h3><a href="https://github.com/krutika-0510/GroceryWise">01. GroceryWise ↗</a></h3>
       <p><strong>FULL-STACK · MOBILE</strong></p>
       <p>A household-focused application bringing pantry, grocery, and food-planning workflows together.</p>
@@ -38,6 +39,7 @@ I'm a Computer Engineering student learning software development by building pra
       <p><a href="https://github.com/krutika-0510/GroceryWise">Explore repository →</a></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/krutika-0510/jewellery-ui-challenge"><img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/main/assets/jewellery-preview.svg" width="100%" alt="Jewellery storefront UI preview" /></a>
       <h3><a href="https://github.com/krutika-0510/jewellery-ui-challenge">02. Jewellery UI Challenge ↗</a></h3>
       <p><strong>FRONTEND · UI ENGINEERING</strong></p>
       <p>A storefront concept focused on product presentation, responsive layouts, and shopping experience.</p>
