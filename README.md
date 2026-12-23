@@ -18,7 +18,7 @@
 
 I'm a Computer Engineering student developing my software engineering skills by building and improving real projects. I enjoy understanding how the parts of an application work together—from user interfaces and APIs to data and backend logic.
 
-- **Building:** GroceryWise, a household food and grocery management application.
+- **In progress:** GroceryWise, a household food and grocery management application.
 - **Learning:** JavaScript, backend development, APIs, databases, and practical AI.
 - **Interested in:** Full-stack development and backend systems engineering.
 
@@ -32,7 +32,8 @@ I'm a Computer Engineering student developing my software engineering skills by 
       <p><strong>FULL-STACK · MOBILE</strong></p>
       <p>A household-focused mobile application connecting pantry tracking, grocery lists, and food-planning workflows.</p>
       <p><sub>React Native · Expo · JavaScript · Node.js · Express · MongoDB</sub></p>
-      <p><sub>Repository: Private for now</sub></p>
+      <p><strong>STATUS: IN PROGRESS</strong></p>
+      <p><sub>Currently under development · Not publicly released</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/krutika-0510/jewellery-ui-challenge"><img src="https://raw.githubusercontent.com/krutika-0510/krutika-0510/main/assets/jewellery-preview.svg" width="100%" alt="Jewellery storefront user interface preview" /></a>
